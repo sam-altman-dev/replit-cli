@@ -1,0 +1,54 @@
+{
+  "scanData": {
+    "target": "paypalobjects.com",
+    "http": {
+      "status": 403,
+      "statusText": "Forbidden",
+      "headers": {
+        "access-control-allow-origin": "*",
+        "cache-control": "no-store",
+        "cf-cache-status": "EXPIRED",
+        "cf-ray": "9c8830abbc0ff00e-LAX",
+        "connection": "keep-alive",
+        "content-encoding": "br",
+        "content-type": "text/html",
+        "date": "Wed, 04 Feb 2026 06:42:48 GMT",
+        "dc": "ccg11-origin-www-1.paypal.com",
+        "paypal-debug-id": "6eba413b57980",
+        "pp-border": "ccg13bdrf5-1.ccg13.slc.paypalinc.com",
+        "server": "cloudflare",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding, Accept-Encoding",
+        "x-content-type-options": "nosniff"
+      },
+      "bodyPreview": "<!DOCTYPE html>\n<html>\n  <head>\n    <meta charset=\"utf-8\">\n    <title>403</title>\n    <link rel=\"stylesheet\" href=\"error.css\" type=\"text/css\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <style>\n      body {\n        background-color: #0494e4;\n        color: #fff;\n        -webkit-font-smoothing: antialiased;\n        font-family: Helvetica Neue,Arial,sans-serif;\n        font-weight: 400;\n      }\n      #logo {\n        background-image: url(https://www.paypalobjects.com/webstatic/i/logo/rebrand/ppcom-white.svg);\n        background-size: cover;\n        background-position: left;\n        background-origin: content-box;\n        display: inline-block;\n        overflow: hidden;\n        height: 38px;\n        width: 163px;\n        background-repeat: no-repeat;\n        margin: 30px 0 0 30px;\n      }\n      p { margin-left: 30px; }\n      span { color: #ddd; }\n    </style>\n  </head>\n<body>\n  <a href=\"//www.paypal.com/\">\n    <span id=\"logo\"></span>\n  </a>\n  <p>\n    <b>403</b>\n    <span>That’s an error.</span>\n  </p>\n  \n</body>\n</html>\n",
+      "waf": "Cloudflare"
+    },
+    "dns": [
+      "151.101.3.1",
+      "162.159.141.96",
+      "151.101.67.1"
+    ],
+    "dnsDesync": {
+      "vulnerable": false,
+      "details": {
+        "aRecords": [
+          "151.101.67.1",
+          "151.101.3.1",
+          "162.159.141.96"
+        ],
+        "aaaaRecords": [],
+        "cname": []
+      },
+      "note": "Basic DNS record consistency check. LLM analysis recommended for advanced desync detection."
+    }
+  },
+  "analysis": {
+    "raw_analysis": "LLM Analysis Failed"
+  },
+  "zeroDayAnalysis": {
+    "analysis": null,
+    "vulnerabilities": []
+  }
+}

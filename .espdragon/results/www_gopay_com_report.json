@@ -1,0 +1,57 @@
+{
+  "scanData": {
+    "target": "www.gopay.com",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "cache-control": "no-store, no-cache, must-revalidate",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-length": "6798",
+        "content-security-policy": "default-src 'self' 'unsafe-inline' *.gopay.cz *.gopay.com goshop.com *.google-analytics.com stats.g.doubleclick.net *.google.com *.google.cz *.googletagmanager.com *.smartsuppcdn.com *.gopaycdn.com *.gopaycdn-test.com *.hotjar.com *.hotjar.io wss://*.hotjar.com *.bing.com *.clarity.ms; connect-src 'self' 'unsafe-inline' 'unsafe-eval' *.gopay.cz *.gopay.com goshop.com *.google-analytics.com *.analytics.google.com *.g.doubleclick.net *.google.com *.google.cz *.googleapis.com cdn.getbeyond.io *.googletagmanager.com *.hostedstatus.com *.leady.com *.crazyegg.com *.hotjar.com *.hotjar.io wss://*.hotjar.com googleads.g.doubleclick.net *.googlesyndication.com *.smartsuppchat.com *.smartsuppcdn.com *.smartsupp.com wss://*.smartsupp.com *.gopaycdn.com *.gopaycdn-test.com *.clarity.ms *.licdn.com *.linkedin.com *.seznam.cz *.bing.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: *.gopay.cz *.gopay.com goshop.com *.google-analytics.com stats.g.doubleclick.net *.google.com *.google.cz *.googleapis.com cdn.getbeyond.io *.googletagmanager.com *.hotjar.com *.crazyegg.com *.facebook.net *.leady.com c.imedia.cz *.googleadservices.com *.seznam.cz *.smartsuppchat.com *.doubleclick.net *.smartsuppcdn.com *.smartsupp.com *.gopaycdn.com *.gopaycdn-test.com *.bing.com *.clarity.ms *.licdn.com *.linkedin.com; img-src 'self' data: *.gopay.cz *.gopay.com goshop.com *.google-analytics.com *.analytics.google.com *.g.doubleclick.net *.google.com *.google.cz *.googleapis.com *.typekit.net *.gstatic.com *.googletagmanager.com *.facebook.com *.seznam.cz *.smartsuppcdn.com *.maxcdn.com *.gopaycdn.com *.gopaycdn-test.com *.hotjar.com *.bing.com *.clarity.ms *.licdn.com *.linkedin.com; style-src 'self' 'unsafe-inline' *.gopay.cz *.gopay.com *.typekit.net *.googletagmanager.com *.googleapis.com *.gopaycdn.com *.gopaycdn-test.com *.hotjar.com; frame-src *; child-src 'none'; frame-ancestors *; font-src 'self' data: use.typekit.net fonts.gstatic.com *.hotjar.com; object-src 'none'; report-to 'default';",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Wed, 04 Feb 2026 06:42:54 GMT",
+        "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+        "permissions-policy": "geolocation=(), midi=(), camera=(), usb=(), magnetometer=(), accelerometer=(), gyroscope=(), microphone=()",
+        "pragma": "no-cache",
+        "referrer-policy": "no-referrer-when-downgrade",
+        "report-to": "{\"group\":\"default\",\"max_age\":31536000,\"endpoints\":[{\"url\":\"https://gopaycz.report-uri.com/a/d/g\"}],\"include_subdomains\":true}",
+        "server": "Apache",
+        "set-cookie": "PHPSESSID=535a005317222b46fb24c21385cbaa4c; path=/; secure; HttpOnly; SameSite=Lax",
+        "strict-transport-security": "max-age=31536000; includeSubdomains; preload",
+        "vary": "X-Requested-With,Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      },
+      "bodyPreview": "<!-- prettier-ignore -->\n<!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <base href=\"https://www.gopay.com/\" /> <title>Meet the powerful payments solution | GoPay</title> <meta name=\"robots\" content=\"index,follow\" /> <meta name=\"description\" content=\"GoPay payment gateway is a proven solution for merchants of all sizes. No setup fees, transparent pricing, 80+ features, Apple Pay and Google Pay. Fast integration and top-notch support available.\" /> <meta name=\"author\" content=\"GoPay\" /> <link rel=\"canonical\" href=\"https://www.gopay.com/en/\" /> <meta property=\"og:site_name\" content=\"GoPay\" /> <meta property=\"og:type\" content=\"website\" /> <meta property=\"og:title\" content=\"Meet the powerful payments solution | GoPay\" /> <meta property=\"og:description\" content=\"GoPay payment gateway is a proven solution for merchants of all sizes. No setup fees, transparent pricing, 80+ features, Apple Pay and Google Pay. Fast integration and top-notch support available.\" /> <meta property=\"og:url\" content=\"https://www.gopay.com/en/\" /> <meta property=\"og:url\" content=\"https://www.gopay.com/en/\" /> <meta property=\"og:image\" content=\"https://site.gopaycdn.com/static/og-image/og-image-default-new.png\" /> <meta property=\"og:image:width\" content=\"640\" /> <meta property=\"og:image:height\" content=\"320\" /> <meta property=\"og:image\" content=\"https://site.gopaycdn.com/static/og-image/og-image-default-new-alt.png\" /> <meta property=\"og:image:width\" content=\"640\" /> <meta property=\"og:image:height\" content=\"640\" /> <meta name=\"twitter:title\" content=\"Meet the powerful payments solution | GoPay\" /> <meta name=\"twitter:description\" content=\"GoPay payment gateway is a proven solution for merchants of all sizes. No setup fees, transparent pricing, 80+ features, Apple Pay and Google Pay. Fast integration and top-notch support available.\" /> <meta name=\"twitter:image\" content=\"https://site.gopaycdn.com/static/og-image/og-image-default-new.png\" /> <meta name=\"twitter:card\" content=\"summary_large_image\" /> <meta name=\"twitter:site\" content=\"www.gopay.com\" /> <meta name=\"twitter:creator\" content=\"@gopaycz\" /> <link rel=\"apple-touch-icon\" href=\"https://static1.gopaycdn.com/favicon/apple-touch-icon-iphone.png\" /> <link rel=\"apple-touch-icon\" sizes=\"152x152\" href=\"https://static1.gopaycdn.com/favicon/apple-touch-icon-ipad.png\" /> <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://static1.gopaycdn.com/favicon/apple-touch-icon-iphone-retina.png\" /> <link rel=\"apple-touch-icon\" sizes=\"167x167\" href=\"https://static1.gopaycdn.com/favicon/apple-touch-icon-ipad-retina.png\" /> <link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://static1.gopaycdn.com/favicon/favicon-32x32.png\" /> <link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"https://static1.gopaycdn.com/favicon/favicon-16x16.png\" /> <link rel=\"manifest\" href=\"https://static1.gopaycdn.com/favicon/site.webmanifest\" /> <link rel=\"mask-icon\" href=\"https://static1.gopaycdn.com/favicon/safari-pinned-tab.svg\" color=\"#1899d6\" /> <link rel=\"shortcut icon\" href=\"https://static1.gopaycdn.com/favicon/favicon.ico\" /> <meta name=\"msapplication-TileColor\" content=\"#2d89ef\" /> <meta name=\"msapplication-config\" content=\"https://static1.gopaycdn.com/favicon/browserconfig.xml\" /> <meta name=\"theme-color\" content=\"#ffffff\" /> <link rel=\"preconnect\" href=\"https://use.typekit.net\" crossorigin> <link rel=\"preconnect\" href=\"https://p.typekit.net\" crossorigin> <link rel=\"preload\" as=\"style\" href=\"https://use.typekit.net/nsw2qht.css\"> <link rel=\"stylesheet\" href=\"https://use.typekit.net/nsw2qht.css\" media=\"print\" onload=\"this.media='all'\"/> <link rel=\"stylesheet\" href=\"https://site.gopaycdn.com/static/app.css?v=1.118.0\" media=\"screen\" /> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=yes\" /> <meta name=\"format-detection\" content=\"telephone=no\" /> <link rel=\"alternate\" hreflang=\"cs\" href=\"https://www.gopay.com/cs/\" /> <link rel=\"alternate\" hreflang=\"en\" href=\"https://www.gopay.com/en/\" /> <link rel=\"alternate\" hreflang=\"hu\" href=\"https://www.gopay.com/hu/\" /> <link rel=\"alternate\" hreflang=\"pl\" href=\"https://www.gopay.com/pl/\" /> <link rel=\"alternate\" hreflang=\"sk\" href=\"https://www.gopay.com/sk/\" /> <link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.gopay.com/en/\" /> <!-- Google Tag Manager --> <script>\n            (function (w, d, s, l, i) {\n                w[l] = w[l] || [];\n                w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });\n                var f = d.getElementsByTagName(s)[0],\n                    j = d.createElement(s),\n                    dl = l != 'dataLayer' ? '&l=' + l : '';\n                j.async = true;\n                j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;\n                f.parentNode.insertBefore(j, f);\n            })(window, document, 'script', 'dataLayer', \"GTM-NC6KVF\");\n        </script> <!-- End Google Tag Manager --> <script type=\"application/ld+json\">\n        {\n    \"@context\"",
+      "waf": "None detected"
+    },
+    "dns": [
+      "3.126.63.155",
+      "18.193.147.173",
+      "63.177.181.112"
+    ],
+    "dnsDesync": {
+      "vulnerable": false,
+      "details": {
+        "aRecords": [
+          "18.193.147.173",
+          "63.177.181.112",
+          "3.126.63.155"
+        ],
+        "aaaaRecords": [],
+        "cname": []
+      },
+      "note": "Basic DNS record consistency check. LLM analysis recommended for advanced desync detection."
+    }
+  },
+  "analysis": {
+    "raw_analysis": "LLM Analysis Failed"
+  },
+  "zeroDayAnalysis": {
+    "analysis": null,
+    "vulnerabilities": []
+  }
+}

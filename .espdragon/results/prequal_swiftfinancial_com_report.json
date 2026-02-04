@@ -1,0 +1,27 @@
+{
+  "scanData": {
+    "target": "prequal.swiftfinancial.com",
+    "http": {
+      "error": "TypeError: fetch failed"
+    },
+    "dns": {
+      "error": "Error: getaddrinfo ENOTFOUND prequal.swiftfinancial.com"
+    },
+    "dnsDesync": {
+      "vulnerable": false,
+      "details": {
+        "aRecords": [],
+        "aaaaRecords": [],
+        "cname": []
+      },
+      "note": "Basic DNS record consistency check. LLM analysis recommended for advanced desync detection."
+    }
+  },
+  "analysis": {
+    "raw_analysis": "LLM Analysis Failed"
+  },
+  "zeroDayAnalysis": {
+    "analysis": null,
+    "vulnerabilities": []
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "scanData": {
+    "target": "swiftcapital.com",
+    "http": {
+      "error": "TypeError: fetch failed"
+    },
+    "dns": [
+      "3.5.78.40",
+      "52.92.201.179",
+      "52.92.146.51",
+      "52.92.237.227",
+      "52.218.232.210",
+      "3.5.84.3",
+      "3.5.85.12",
+      "52.92.239.123"
+    ],
+    "dnsDesync": {
+      "vulnerable": false,
+      "details": {
+        "aRecords": [
+          "3.5.78.40",
+          "52.92.237.227",
+          "52.92.239.123",
+          "3.5.85.12",
+          "3.5.84.3",
+          "52.218.232.210",
+          "52.92.146.51",
+          "52.92.201.179"
+        ],
+        "aaaaRecords": [],
+        "cname": []
+      },
+      "note": "Basic DNS record consistency check. LLM analysis recommended for advanced desync detection."
+    }
+  },
+  "analysis": {
+    "raw_analysis": "LLM Analysis Failed"
+  },
+  "zeroDayAnalysis": {
+    "analysis": null,
+    "vulnerabilities": []
+  }
+}

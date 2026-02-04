@@ -1,0 +1,29 @@
+{
+  "scanData": {
+    "target": "*.paydiant.com",
+    "http": {
+      "error": "TypeError: fetch failed"
+    },
+    "dns": {
+      "error": "Error: getaddrinfo ENOTFOUND *.paydiant.com"
+    },
+    "dnsDesync": {
+      "vulnerable": false,
+      "details": {
+        "aRecords": [
+          "3.33.139.32"
+        ],
+        "aaaaRecords": [],
+        "cname": []
+      },
+      "note": "Basic DNS record consistency check. LLM analysis recommended for advanced desync detection."
+    }
+  },
+  "analysis": {
+    "raw_analysis": "LLM Analysis Failed"
+  },
+  "zeroDayAnalysis": {
+    "analysis": null,
+    "vulnerabilities": []
+  }
+}

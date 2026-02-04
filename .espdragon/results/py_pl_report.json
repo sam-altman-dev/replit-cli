@@ -1,0 +1,64 @@
+{
+  "scanData": {
+    "target": "py.pl",
+    "http": {
+      "status": 404,
+      "statusText": "Not Found",
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-expose-headers": "Server-Timing",
+        "cache-control": "max-age=0, no-cache, no-store, must-revalidate",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-security-policy": "default-src 'self' https://*.paypal.com https://*.paypalobjects.com; script-src 'nonce-N6qC9A5hGkiE9lL6otlh6BGDHgIySihB6khvR21EkjuMaM7b' 'self' https://*.paypal.com https://*.paypalobjects.com 'unsafe-inline'; img-src 'self' https:; font-src 'self' https://*.paypalobjects.com https://*.paypal.com; form-action 'self' https://*.paypal.com; base-uri 'self' https://*.paypal.com; object-src 'none'; upgrade-insecure-requests;; report-uri https://www.paypal.com/csplog/api/log/csp",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Wed, 04 Feb 2026 06:42:48 GMT",
+        "dc": "ccg11-origin-www-1.paypal.com",
+        "etag": "W/\"e61-8R7RsCn/s8Ce4NBlzFHL83fOY8U\"",
+        "paypal-debug-id": "f256449c48181",
+        "server-timing": "\"traceparent;desc=\"00-0000000000000000000f256449c48181-29b2813dd443cacf-01\"\";content-encoding;desc=\"gzip\",x-cdn;desc=\"fastly\"",
+        "set-cookie": "nsid=s%3Aslfysh2rsDHfA9BROlKFSxbbEfQ6JP6d.L3KQeHpTrc0yjakf1GjVfoSQ1P1wf%2FrTD6u%2FC2snddQ; Path=/; HttpOnly; Secure",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish, 1.1 varnish",
+        "x-cache": "MISS, MISS, MISS",
+        "x-cache-hits": "0, 0, 0",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-served-by": "cache-bur-kbur8200099-BUR, cache-bur-kbur8200099-BUR",
+        "x-timer": "S1770187369.724074,VS0,VE146",
+        "x-xss-protection": "1; mode=block"
+      },
+      "bodyPreview": "<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\" /><!--Script info: script: node, template:  , date: Feb 3, 2026 22:42:48 -08:00, country: US, language: en web version:  content version:  hostname : rZJvnqaaQhLn/nmWT8cSUm+72VQ7inHL3/Hcdc+kZ877ihSqjI1l64Ed1ImM+Je5 rlogid : rZJvnqaaQhLn%2FnmWT8cSUoPkyzkLUy5ppwufZfitB4TpxnlTtxV2efEZLbCAGl8rQLKi1hJ8edK4X5VLRHIL%2FZnBaS7LQcEm_19c2763a983 --><link rel=\"shortcut icon\" sizes=\"196x196\" href=\"https://www.paypalobjects.com/webstatic/icon/pp196.png\" /><link rel=\"shortcut icon\" type=\"image/x-icon\" href=\"https://www.paypalobjects.com/webstatic/icon/favicon.ico\" /><link rel=\"icon\" type=\"image/x-icon\" href=\"https://www.paypalobjects.com/webstatic/icon/pp32.png\" /><title>PayPal Kraken Sample application</title><link rel=\"stylesheet\" href=\"https://www.paypalobjects.com/web/res/b5f/12b4a9da96fba3c903ae17fdcc16e/css/app.css\" /></head><body><div class=\"px-nav\"><nav role=\"navigation\"><div class=\"px-nav-logo\"><a href=\"\"><img src=\"https://www.paypalobjects.com/webstatic/logo/logo_paypal_106x27.png\" alt=\"PayPal\" /></a></div><ul class=\"px-nav-actions\"></ul></nav></div><div class=\"contents\" id=\"contents\" role=\"main\"><h1>File not found</h1><p>The input URL did not resolve to a route.</p></div><footer class=\"px-footer-container\"><div class=\"container\"><div class=\"px-footer row\"><div class=\"col-xs-12\"><ul class=\"inline\"><li><a href=\"/webapps/helpcenter/helphub/home/\" class=\"scTrack:help_link\" target=\"_blank\">Help</a></li><li><a href=\"#contact\" target=\"_blank\">Contact</a></li><li><a href=\"/webapps/helpcenter/helphub/home/\" class=\"scTrack:contact_us_link\" target=\"_blank\">Contact</a></li><li><a href=\"/webapps/mpp/paypal-safety-and-security\" class=\"scTrack:security_link\" target=\"_blank\">Security</a></li></ul><ul class=\"inline\"><li class=\"copyright hidden-phone\">©1999-2014 PayPal, Inc. All rights reserved.</li><li><a href=\"https://cms.paypal.com/cgi-bin/marketingweb?cmd=_render-content&amp;fli=true&amp;content_ID=ua/Privacy_full&amp;locale.x=en-US\" target=\"_blank\">Privacy</a></li><li><a href=\"/webapps/mpp/ua/legalhub-full?country.x=US&amp;locale.x=en_US\" name=\"legal\" target=\"_blank\">Legal</a></li><li><a href=\"https://cms.paypal.com/cgi-bin/marketingweb?cmd=_render-content&amp;fli=true&amp;content_ID=ua/upcoming_policies_full&amp;locale.x=en_US\" name=\"policyUpdates\" target=\"_blank\">Policy updates</a></li></ul></div></div></div></footer><script data-main=\"https://www.paypalobjects.com/web/res/b5f/12b4a9da96fba3c903ae17fdcc16e/js/app\" src=\"//www.paypalobjects.com/js/lib/requirejs/2.1.20/require.js\"></script><script src=\"https://www.paypalobjects.com/pa/js/pa.js\"></script><script>(function(){if (typeof PAYPAL == 'undefined') {PAYPAL = {};}if(typeof PAYPAL.analytics != \"undefined\"){PAYPAL.core = PAYPAL.core || {};PAYPAL.core.pta = PAYPAL.analytics.setup({data:'pgrp=unpshorturlnodeweb%2Ferrors%2F404.dust&page=unpshorturlnodeweb%2Ferrors%2F404.dust&qual=&comp=unpshorturlnodeweb&tsrce=unpshorturlnodeweb&cu=0&ef_policy=ccpa&c_prefs=&pxpguid=&pgst=1770187368835&calc=f256449c48181&csci=1dcffe92fa534cfca4296adf38b0a8ec&nsid=slfysh2rsDHfA9BROlKFSxbbEfQ6JP6d&rsta=en_US&ccpg=US&pgtf=Nodejs&s=ci&env=live', url:'https:\\/\\/t.paypal.com\\/ts'});}}());</script><noscript><img src=\"https://t.paypal.com/ts?nojs=1&pgrp=unpshorturlnodeweb%2Ferrors%2F404.dust&page=unpshorturlnodeweb%2Ferrors%2F404.dust&qual=&comp=unpshorturlnodeweb&tsrce=unpshorturlnodeweb&cu=0&ef_policy=ccpa&c_prefs=&pxpguid=&pgst=1770187368835&calc=f256449c48181&csci=1dcffe92fa534cfca4296adf38b0a8ec&nsid=slfysh2rsDHfA9BROlKFSxbbEfQ6JP6d&rsta=en_US&ccpg=US&pgtf=Nodejs&s=ci&env=live\" alt=\"\" height=\"1\" width=\"1\" border=\"0\"></noscript></body></html>",
+      "waf": "None detected"
+    },
+    "dns": [
+      "151.101.2.133",
+      "151.101.130.133",
+      "151.101.194.133",
+      "151.101.66.133"
+    ],
+    "dnsDesync": {
+      "vulnerable": false,
+      "details": {
+        "aRecords": [
+          "151.101.194.133",
+          "151.101.66.133",
+          "151.101.130.133",
+          "151.101.2.133"
+        ],
+        "aaaaRecords": [],
+        "cname": []
+      },
+      "note": "Basic DNS record consistency check. LLM analysis recommended for advanced desync detection."
+    }
+  },
+  "analysis": {
+    "raw_analysis": "LLM Analysis Failed"
+  },
+  "zeroDayAnalysis": {
+    "analysis": null,
+    "vulnerabilities": []
+  }
+}

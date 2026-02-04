@@ -1,0 +1,29 @@
+{
+  "scanData": {
+    "target": "api.loanbuilder.com",
+    "http": {
+      "error": "TypeError: fetch failed"
+    },
+    "dns": {
+      "error": "Error: getaddrinfo ENOTFOUND api.loanbuilder.com"
+    },
+    "dnsDesync": {
+      "vulnerable": false,
+      "details": {
+        "aRecords": [],
+        "aaaaRecords": [],
+        "cname": [
+          "api.loanbuilder.com.cdn.cloudflare.net"
+        ]
+      },
+      "note": "Basic DNS record consistency check. LLM analysis recommended for advanced desync detection."
+    }
+  },
+  "analysis": {
+    "raw_analysis": "LLM Analysis Failed"
+  },
+  "zeroDayAnalysis": {
+    "analysis": null,
+    "vulnerabilities": []
+  }
+}

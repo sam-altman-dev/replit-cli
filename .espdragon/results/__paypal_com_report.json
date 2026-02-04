@@ -1,0 +1,27 @@
+{
+  "scanData": {
+    "target": "*.paypal.com",
+    "http": {
+      "error": "TypeError: fetch failed"
+    },
+    "dns": {
+      "error": "Error: getaddrinfo ENOTFOUND *.paypal.com"
+    },
+    "dnsDesync": {
+      "vulnerable": false,
+      "details": {
+        "aRecords": [],
+        "aaaaRecords": [],
+        "cname": []
+      },
+      "note": "Basic DNS record consistency check. LLM analysis recommended for advanced desync detection."
+    }
+  },
+  "analysis": {
+    "raw_analysis": "LLM Analysis Failed"
+  },
+  "zeroDayAnalysis": {
+    "analysis": null,
+    "vulnerabilities": []
+  }
+}

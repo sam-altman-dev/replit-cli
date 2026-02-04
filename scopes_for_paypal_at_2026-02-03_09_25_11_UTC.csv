@@ -1,0 +1,54 @@
+identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at
+com.paypal.herehd,APPLE_STORE_APP_ID,"",false,false,low,low,low,low,,2018-08-17 19:25:03 UTC,2024-04-10 17:57:36 UTC
+351727428,APPLE_STORE_APP_ID,[iOS Venmo App](https://apps.apple.com/us/app/venmo/id351727428),true,true,,,,critical,,2018-08-17 19:25:24 UTC,2023-01-24 12:54:59 UTC
+com.xoom.app,APPLE_STORE_APP_ID,"",true,true,high,high,high,critical,,2018-08-17 19:25:56 UTC,2023-07-13 09:08:57 UTC
+com.yourcompany.PPClient,APPLE_STORE_APP_ID,"",false,true,high,high,high,critical,,2018-08-17 19:26:10 UTC,2024-04-10 19:01:40 UTC
+com.paypal.here,APPLE_STORE_APP_ID,"",false,false,low,low,low,low,,2018-08-17 19:26:51 UTC,2024-04-10 17:57:48 UTC
+com.paypal.merchant,APPLE_STORE_APP_ID,"",true,true,high,high,high,critical,,2018-08-17 19:27:05 UTC,2023-07-13 09:08:57 UTC
+com.xoom.android.app,GOOGLE_PLAY_APP_ID,"",true,true,high,high,high,critical,,2018-08-17 19:27:21 UTC,2023-07-13 09:08:57 UTC
+com.paypal.merchant.client,GOOGLE_PLAY_APP_ID,"",true,true,high,high,high,critical,,2018-08-17 19:27:34 UTC,2023-07-13 09:08:57 UTC
+com.paypal.android.p2pmobile,GOOGLE_PLAY_APP_ID,"",true,true,high,high,high,critical,,2018-08-17 19:28:06 UTC,2023-07-13 09:08:58 UTC
+com.venmo,GOOGLE_PLAY_APP_ID,"",true,true,high,high,high,critical,,2018-08-17 19:28:23 UTC,2023-07-13 09:08:58 UTC
+com.paypal.here,GOOGLE_PLAY_APP_ID,"",false,false,low,low,low,low,,2018-08-17 19:29:08 UTC,2024-04-10 17:57:57 UTC
+www.paypal-*.com,URL,"PayPal's Partner Sites (www.paypal-__.com) are mainly marketing based sites that are not part of the core PayPal customer domains (.paypal.com) and are managed by hosting vendor companies. They have variable timelines and are often decommissioned. A listing of these sites designated for deprecation will not be publically maintained due to frequent changes. When researching bugs on these sites, please keep this in mind as bug Submissions for sites on schedule for deprecation will not be honored.
+Submissions of bugs relating to services or domains not referenced above or for sites on schedule for deprecation are ineligible for the Bug Bounty Program and will not be eligible for a Bounty Payment.
+",true,true,high,high,high,low,,2018-08-17 19:29:37 UTC,2024-04-10 18:01:17 UTC
+*.xoom.com,URL,"",true,true,high,high,high,critical,,2018-08-17 19:30:02 UTC,2023-07-13 09:09:01 UTC
+*.paypal.com,URL,"",true,true,,,,critical,,2018-08-17 19:30:11 UTC,2023-01-24 12:54:53 UTC
+*.braintreegateway.com,URL,"",true,true,,,,critical,,2018-08-17 19:30:29 UTC,2024-04-10 18:26:00 UTC
+*.paydiant.com,URL,"",true,true,high,high,high,critical,,2018-08-17 19:30:49 UTC,2023-07-13 09:09:01 UTC
+*.venmo.com,URL,"",true,true,high,high,high,critical,,2018-08-17 19:31:05 UTC,2023-07-13 09:09:01 UTC
+paypalobjects.com,URL,"",true,true,,,,medium,,2018-09-27 20:37:05 UTC,2024-04-10 18:05:00 UTC
+paypal.me,URL,"",true,true,,,,critical,,2018-09-27 20:37:23 UTC,2023-01-24 12:54:53 UTC
+py.pl,URL,"",true,true,,,,critical,,2018-09-27 20:37:33 UTC,2023-01-24 12:54:53 UTC
+*.braintreepayments.com,URL,"For testing and account creation, please use *.sand.braintreepayments.com rather than production.",true,true,,,,critical,,2019-02-01 19:14:18 UTC,2023-01-24 12:54:54 UTC
+*.braintree-api.com,URL,"For testing and account creation, please use *.sandbox.braintree-api.com rather than production.",true,true,,,,critical,,2019-02-01 19:15:56 UTC,2023-01-24 12:54:54 UTC
+*.braintree.tools,URL,"Please note, this is a development environment that is constantly in flux. Accordingly, vulnerabilities found on this asset will generally have lower impact and payouts.",true,true,,,,critical,,2019-02-14 21:40:36 UTC,2023-01-24 12:54:54 UTC
+prequal.swiftfinancial.com,URL,"We are aware that the root URL of this domain returns an error, the API is functioning correctly.",true,true,,,,low,,2019-06-05 16:41:23 UTC,2024-04-10 18:11:13 UTC
+partner.swiftfinancial.com,URL,"We are aware that the root URL of this domain returns an error, the API is functioning correctly.",true,true,,,,low,,2019-06-05 16:41:52 UTC,2024-04-10 18:09:40 UTC
+decision.swiftfinancial.com,URL,"We are aware that the root URL of this domain returns an error, the API is functioning correctly.",true,true,,,,low,,2019-06-05 16:43:40 UTC,2024-04-10 18:08:48 UTC
+pigeon.swiftfinancial.com,URL,"We are aware that the root URL of this domain returns an error, the API is functioning correctly.",true,true,,,,low,,2019-06-05 16:44:27 UTC,2024-04-10 18:09:57 UTC
+scrutiny.swiftfinancial.com,URL,"We are aware that the root URL of this domain returns an error, the API is functioning correctly.",true,true,,,,low,,2019-06-05 16:45:03 UTC,2024-04-10 18:10:04 UTC
+www.swiftcapital.com,URL,"",true,true,,,,low,,2019-07-08 16:40:23 UTC,2024-04-10 18:14:24 UTC
+www.loanbuilder.com,URL,"",true,true,,,,low,,2019-07-08 16:41:59 UTC,2024-04-10 18:13:16 UTC
+www.swiftfinancial.com,URL,"",true,true,,,,low,,2019-07-08 16:43:39 UTC,2024-04-10 18:10:14 UTC
+api.swiftfinancial.com,URL,"",true,true,,,,low,,2019-07-08 16:44:39 UTC,2024-04-10 17:52:36 UTC
+my.swiftfinancial.com,URL,"",true,true,,,,low,,2019-07-08 16:44:56 UTC,2024-04-10 18:09:27 UTC
+api.loanbuilder.com,URL,"",true,true,,,,low,,2019-07-08 16:45:10 UTC,2024-04-10 18:12:19 UTC
+my.loanbuilder.com,URL,"",true,true,,,,low,,2019-07-08 16:45:27 UTC,2024-04-10 18:12:36 UTC
+loanbuilder.com,URL,"",true,true,,,,low,,2019-07-08 16:46:08 UTC,2024-04-10 18:12:27 UTC
+swiftfinancial.com,URL,"",true,true,,,,low,,2019-07-08 16:46:24 UTC,2024-04-10 18:10:46 UTC
+swiftcapital.com,URL,"",true,true,,,,low,,2019-07-08 16:46:42 UTC,2024-04-10 18:14:15 UTC
+*.paypalcorp.com,URL,"",true,true,,,,critical,,2020-08-07 09:12:31 UTC,2023-01-24 12:54:55 UTC
+*.paypal.cn,URL,"**Please submit all `https://www.paypal.cn/` reports to the associated bounty program:**
+- Paypal.vulbox.com",false,false,,,,critical,,2021-01-06 17:08:07 UTC,2023-05-03 18:45:40 UTC
+braintree.com,URL,"Please note braintree.com does not belong to PayPal, and as such is out of scope. ",false,false,,,,critical,,2021-01-21 21:20:01 UTC,2023-01-24 12:54:56 UTC
+*.hyperwallet.com,URL,"",true,true,,,,critical,,2021-03-01 20:02:26 UTC,2023-01-24 12:54:55 UTC
+*.paylution.com,URL,"",true,true,,,,critical,,2021-03-01 20:02:36 UTC,2023-01-24 12:54:55 UTC
+*.atlassian.net,OTHER,,false,false,,,,critical,,2023-03-20 19:26:08 UTC,2023-03-20 19:26:08 UTC
+www.gopay.com,URL,"**Please submit all `Gopay` reports to:**
+- Paypal.vulbox.com
+",false,false,,,,critical,,2023-05-01 23:27:21 UTC,2023-05-03 18:46:23 UTC
+sandbox.braintreegateway.com,URL,"",true,true,high,high,high,medium,,2024-04-10 18:15:03 UTC,2024-04-10 18:15:03 UTC
+Braintree SDK,OTHER,,true,true,,,,critical,,2024-04-10 18:27:15 UTC,2024-04-10 18:27:15 UTC
+PayPal SDK,OTHER,,true,true,,,,critical,,2024-04-10 18:27:41 UTC,2024-04-10 18:27:41 UTC

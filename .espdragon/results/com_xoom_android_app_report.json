@@ -1,0 +1,27 @@
+{
+  "scanData": {
+    "target": "com.xoom.android.app",
+    "http": {
+      "error": "TypeError: fetch failed"
+    },
+    "dns": {
+      "error": "Error: getaddrinfo ENOTFOUND com.xoom.android.app"
+    },
+    "dnsDesync": {
+      "vulnerable": false,
+      "details": {
+        "aRecords": [],
+        "aaaaRecords": [],
+        "cname": []
+      },
+      "note": "Basic DNS record consistency check. LLM analysis recommended for advanced desync detection."
+    }
+  },
+  "analysis": {
+    "raw_analysis": "LLM Analysis Failed"
+  },
+  "zeroDayAnalysis": {
+    "analysis": null,
+    "vulnerabilities": []
+  }
+}

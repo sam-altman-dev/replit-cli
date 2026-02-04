@@ -1,0 +1,59 @@
+{
+  "scanData": {
+    "target": "sandbox.braintreegateway.com",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "cache-control": "max-age=0, private, must-revalidate",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "9c8830d269431d3e-LAX",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-security-policy": "frame-ancestors 'self'",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Wed, 04 Feb 2026 06:42:54 GMT",
+        "paypal-debug-id": "babbc17f706cb",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "server": "cloudflare",
+        "set-cookie": "__cf_bm=gg8EY.5OEsqFOcjsrGYkQ0AqabTrjrFeHjiCD5BaRIM-1770187374.4621193-1.0.1.1-876zjVBix4T2pcRU_qTWCj1A0ik92KNNagicWjG8FnfrPOf55RnepvdORs5GY6fFjPdobXW44H6XzYkBwwJ5vs6C2DzY2U0vApdQV6SwpTfWi8yn61ZcLq6uG39TrNia; HttpOnly; Secure; Path=/; Domain=sandbox.braintreegateway.com; Expires=Wed, 04 Feb 2026 07:12:54 GMT",
+        "strict-transport-security": "max-age=31536000",
+        "transfer-encoding": "chunked",
+        "vary": "Accept,Accept-Encoding",
+        "x-broxyid": "1622b196-493e-4c6f-b22c-0114e0b48964",
+        "x-content-type-options": "nosniff",
+        "x-download-options": "noopen",
+        "x-frame-options": "SAMEORIGIN",
+        "x-permitted-cross-domain-policies": "none",
+        "x-request-id": "1622b196-493e-4c6f-b22c-0114e0b48964",
+        "x-runtime": "0.049557",
+        "x-xss-protection": "1; mode=block"
+      },
+      "bodyPreview": "<!DOCTYPE html>\n<!--[if IE 8 ]>    <html lang=\"en\" class=\"no-js ie8 ie\"> <![endif]-->\n<!--[if IE 9 ]>    <html lang=\"en\" class=\"no-js ie9 ie\"> <![endif]-->\n<!--[if (gt IE 9)|!(IE)]><!-->\n<html lang=\"en\" class=\"no-js\"> <!--<![endif]-->\n<head>\n  <title>Braintree Gateway Login | PayPal Braintree</title>\n\n  <!-- META -->\n  <meta charset=\"utf-8\">\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <meta property=\"og:title\" content=\"Braintree Gateway Login | PayPal Braintree\" />\n  <meta property=\"og:description\" content=\"Log in to your Braintree account here or find out how you can log in with your PayPal account\" />\n  <meta name=”description” content=”Log in to your Braintree account here or find out how you can log in with your PayPal account”>\n  <meta name=\"csrf-param\" content=\"authenticity_token\" />\n<meta name=\"csrf-token\" content=\"9jfsgpHDKIV_3l9boGBt4oCOu1gmGKTqqCNqygjrwKjLEGaiW28xu4mdaFlxhGLH8gREXlAQoqor28YeP0N_HA\" />\n\n  <!-- CSS -->\n  <link rel=\"stylesheet\" href=\"https://gstatic.sandbox.braintreegateway.com/assets/application-7f6744518412455147ae4acda48dfc02a6e7797d09241ef44995b7de77bdcde0.css\" media=\"screen\" />\n\n  <!-- JS -->\n  <script src=\"https://gstatic.sandbox.braintreegateway.com/assets/bundle.vendor-1973740cf34e864780ccd09f0b1ff9c05f625ab1ee5e97da6b716c6b41d15c2d.js\"></script>\n  <script src=\"https://gstatic.sandbox.braintreegateway.com/assets/bundle-25abcbcb89bcd30ceff9922b8be04a0ceba4c5c4c672f244ac39b5a66df532b8.js\"></script>\n\n  <!-- FPTI Client-Side Analytics -->\n    <script src=\"https://www.paypalobjects.com/staging/pa/js/min/pa.js\"></script>\n\n  <!-- Cookie banner -->\n  <script type=\"application/json\" id=\"policy-data\">\n  {\n    \"policies\": [\"CookieBanner\"],\n    \"tenant\": \"braintree\",\n    \"policyData\": { \"country\":\"US\", \"language\":\"en\" }, \"tenantData\" : {\"cookieDomain\":\".braintreegateway.com\"}\n  }\n</script>\n<script src=\"https://www.paypalobjects.com/ncs/ncs.js\"></script>\n\n  <!-- FAVICON -->\n  <link rel=\"icon\" type=\"image/x-icon\"  href=\"https://gstatic.sandbox.braintreegateway.com/paypal_braintree_favicon.ico\"/>\n\n  <!-- FPTI Client-Side Analytics -->\n    <script src=\"https://www.paypalobjects.com/staging/pa/js/min/pa.js\"></script>\n\n</head>\n\n<body lang=\"en\" class='no-nav login-body unified-panel'>\n  <div data-js=\"notification-alert\">\n    \n<script src=\"https://gstatic.sandbox.braintreegateway.com/assets/make_alert_closeable-fca879a01a30d19db7b98828cb87fb43c99fb63dacc5a50cb32c3bc38a93545b.js\"></script>\n\n<script type=\"text/javascript\">\n  $(document).on(\".unified-panel [data-js=closable-alert-button]\", function(el){\n    var $alert = $(el).closest(\".alert\");\n\n    $(el).click(function() {\n      $alert.remove();\n    });\n\n    setTimeout(function() {\n      $alert.remove();\n    }, 10000);\n  });\n\n  var alertsContainer = $(\"#flash-banner\");\n\n  var showAlert = function(alertHtml){\n    var $alert = $(alertHtml);\n\n    alertsContainer.prepend($alert);\n\n    return $alert;\n  };\n\n  window.AlertNotification = {\n    removeAll: function(){\n      return alertsContainer.find(\".alert\").remove();\n    },\n\n    showSuccess: function(message){\n      var alertHtml = \"\\n<div class=\\\"alert success\\\">\\n  <div class=\\\"detail\\\">\\n    <h6>Success<\\/h6>\\n    <p>TEMPORARY-MESSAGE<\\/p>\\n      <span class=\\\"alert__close\\\" data-js=\\\"closable-alert-button\\\">Close<\\/span>\\n      <script>\\n        document.addEventListener(\\'DOMContentLoaded\\', function() {\\n          makeAlertCloseable(\\\".unified-panel [data-js=closable-alert-button]\\\");\\n        });\\n      <\\/script>\\n  <\\/div>\\n<\\/div>\\n\".replaceAll(\"TEMPORARY-MESSAGE\", message);\n      return showAlert(alertHtml);\n    },\n\n    showErrorToast: function(message){\n      var alertHtml = \"\\n<div class=\\\"alert error_toast\\\">\\n  <div class=\\\"detail\\\">\\n    <h6>Error_toast<\\/h6>\\n    <p>TEMPORARY-MESSAGE<\\/p>\\n      <span class=\\\"alert__close\\\" data-js=\\\"closable-alert-button\\\">Close<\\/span>\\n      <script>\\n        document.addEventListener(\\'DOMContentLoaded\\', function() {\\n          makeAlertCloseable(\\\".unified-panel [data-js=closable-alert-button]\\\");\\n        });\\n      <\\/script>\\n  <\\/div>\\n<\\/div>\\n\".replaceAll(\"TEMPORARY-MESSAGE\", message);\n      return showAlert(alertHtml);\n    },\n\n    showNotice: function(message){\n      var alertHtml = \"\\n<div class=\\\"alert notice\\\">\\n  <div class=\\\"detail\\\">\\n    <h6>Notice<\\/h6>\\n    <p>TEMPORARY-MESSAGE<\\/p>\\n  <\\/div>\\n<\\/div>\\n\".replaceAll(\"TEMPORARY-MESSAGE\", message);\n      return showAlert(alertHtml);\n    },\n\n    showError: function(message){\n      var alertHtml = \"\\n<div class=\\\"alert error\\\">\\n  <div class=\\\"detail\\\">\\n    <h6>Error<\\/h6>\\n    <p>TEMPORARY-MESSAGE<\\/p>\\n  <\\/div>\\n<\\/div>\\n\".replaceAll(\"TEMPORARY-MESSAGE\", message);\n      return showAlert(alertHtml);\n    },\n  };\n</script>\n\n  </div>\n  <noscript>\n    <div class='alert error'>\n        <div class='detail'>\n        <h6>Error</h6>\n        <p>You need JavaScript enabled to use this application.</",
+      "waf": "Cloudflare"
+    },
+    "dns": [
+      "159.242.242.129",
+      "159.242.242.128"
+    ],
+    "dnsDesync": {
+      "vulnerable": false,
+      "details": {
+        "aRecords": [
+          "159.242.242.128",
+          "159.242.242.129"
+        ],
+        "aaaaRecords": [],
+        "cname": []
+      },
+      "note": "Basic DNS record consistency check. LLM analysis recommended for advanced desync detection."
+    }
+  },
+  "analysis": {
+    "raw_analysis": "LLM Analysis Failed"
+  },
+  "zeroDayAnalysis": {
+    "analysis": null,
+    "vulnerabilities": []
+  }
+}

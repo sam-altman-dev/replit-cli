@@ -1,0 +1,42 @@
+{
+  "scanData": {
+    "target": "braintree.com",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html",
+        "date": "Wed, 04 Feb 2026 06:42:52 GMT",
+        "etag": "W/\"68dd879a-adf\"",
+        "last-modified": "Wed, 01 Oct 2025 19:57:14 GMT",
+        "server": "nginx/1.18.0 (Ubuntu)",
+        "transfer-encoding": "chunked"
+      },
+      "bodyPreview": "<!doctype html>\n<html lang='en'>\n<head>\n  <meta charset='UTF-8' />\n  <meta content='IE=Edge' http-equiv='X-UA-Compatible'>\n  <meta name='description' content='Braintree'>\n\n  <!-- iOS meta tags & icons -->\n  <meta name='apple-mobile-web-app-capable' content='yes'>\n  <meta name='apple-mobile-web-app-status-bar-style' content='black'>\n  <meta name='apple-mobile-web-app-title' content='frontend'>\n  <link rel='apple-touch-icon' sizes='57x57' href='/design/favicon/apple-icon-57x57.png'>\n  <link rel='apple-touch-icon' sizes='60x60' href='/design/favicon/apple-icon-60x60.png'>\n  <link rel='apple-touch-icon' sizes='72x72' href='/design/favicon/apple-icon-72x72.png'>\n  <link rel='apple-touch-icon' sizes='76x76' href='/design/favicon/apple-icon-76x76.png'>\n  <link rel='apple-touch-icon' sizes='114x114' href='/design/favicon/apple-icon-114x114.png'>\n  <link rel='apple-touch-icon' sizes='120x120' href='/design/favicon/apple-icon-120x120.png'>\n  <link rel='apple-touch-icon' sizes='144x144' href='/design/favicon/apple-icon-144x144.png'>\n  <link rel='apple-touch-icon' sizes='152x152' href='/design/favicon/apple-icon-152x152.png'>\n  <link rel='apple-touch-icon' sizes='180x180' href='/design/favicon/apple-icon-180x180.png'>\n\n  <!-- Favicon -->\n  <link rel='icon' type='image/png' sizes='192x192' href='/design/favicon/android-icon-192x192.png'>\n  <link rel='icon' type='image/png' sizes='32x32' href='/design/favicon/favicon-32x32.png'>\n  <link rel='icon' type='image/png' sizes='96x96' href='/design/favicon/favicon-96x96.png'>\n  <link rel='icon' type='image/png' sizes='16x16' href='/design/favicon/favicon-16x16.png'>\n\n  <link rel='preconnect' href='https://fonts.googleapis.com'>\n  <link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>\n  <link\n    href='https://fonts.googleapis.com/css2?family=Chivo+Mono:ital,wght@0,100..900;1,100..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Victor+Mono:ital,wght@0,100..700;1,100..700&display=swap'\n    rel='stylesheet'>\n\n  <title>Braintree</title>\n  <meta name='viewport'\n        content='width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no' />\n  <script>\n    function openPopupVideo(url) {\n      const video = document.getElementById('popup-video');\n      if (video && video instanceof HTMLVideoElement) {\n        video.src = url;\n        video.currentTime = 0;\n        video.onloadeddata = function() {\n          video.play();\n        };\n        document.body.classList.add('show_popup_video');\n      }\n    }\n  </script>\n  <script type=\"module\" crossorigin src=\"/assets/index-RPIdA32a.js\"></script>\n  <link rel=\"stylesheet\" crossorigin href=\"/assets/index-CL8UJ--F.css\">\n</head>\n<body>\n<div id='root'></div>\n</body>\n</html>\n",
+      "waf": "None detected"
+    },
+    "dns": [
+      "104.248.173.102"
+    ],
+    "dnsDesync": {
+      "vulnerable": false,
+      "details": {
+        "aRecords": [
+          "104.248.173.102"
+        ],
+        "aaaaRecords": [],
+        "cname": []
+      },
+      "note": "Basic DNS record consistency check. LLM analysis recommended for advanced desync detection."
+    }
+  },
+  "analysis": {
+    "raw_analysis": "LLM Analysis Failed"
+  },
+  "zeroDayAnalysis": {
+    "analysis": null,
+    "vulnerabilities": []
+  }
+}

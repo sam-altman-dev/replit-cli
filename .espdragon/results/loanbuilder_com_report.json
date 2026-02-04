@@ -1,0 +1,43 @@
+{
+  "scanData": {
+    "target": "loanbuilder.com",
+    "http": {
+      "error": "TypeError: fetch failed"
+    },
+    "dns": [
+      "52.92.152.11",
+      "52.92.165.251",
+      "16.12.88.107",
+      "3.5.81.181",
+      "3.5.82.254",
+      "52.218.249.242",
+      "3.5.76.3",
+      "3.5.81.250"
+    ],
+    "dnsDesync": {
+      "vulnerable": false,
+      "details": {
+        "aRecords": [
+          "3.5.76.3",
+          "52.218.249.242",
+          "3.5.82.254",
+          "16.12.88.107",
+          "3.5.81.181",
+          "52.92.165.251",
+          "3.5.81.250",
+          "52.92.152.11"
+        ],
+        "aaaaRecords": [],
+        "cname": []
+      },
+      "note": "Basic DNS record consistency check. LLM analysis recommended for advanced desync detection."
+    }
+  },
+  "analysis": {
+    "raw_analysis": "LLM Analysis Failed"
+  },
+  "zeroDayAnalysis": {
+    "analysis": null,
+    "vulnerabilities": []
+  }
+}

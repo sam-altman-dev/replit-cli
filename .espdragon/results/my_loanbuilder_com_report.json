@@ -1,0 +1,57 @@
+{
+  "scanData": {
+    "target": "my.loanbuilder.com",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "9c8830bcb9fb945e-SJC",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html",
+        "cross-origin-opener-policy": "same-origin",
+        "date": "Wed, 04 Feb 2026 06:42:51 GMT",
+        "last-modified": "Fri, 30 Jan 2026 21:26:52 GMT",
+        "server": "cloudflare",
+        "set-cookie": "__cf_bm=nzR9XPSxxQf.B4.5zgjc8scYWYQmwKc8bAXve0s32iQ-1770187371-1.0.1.1-2yjYAN7f_dECrxEsPqpZqglVrtN3U1T98wfQHf5s0AzZv4yJbFz1WXQlojU_ocIirwQEwgSbalJYeXf5Me7oeaMYqHLlk_xkILBgPF5WEaE; path=/; expires=Wed, 04-Feb-26 07:12:51 GMT; domain=.loanbuilder.com; HttpOnly; Secure; SameSite=None",
+        "strict-transport-security": "max-age=15552000; includeSubDomains; preload",
+        "transfer-encoding": "chunked",
+        "vary": "accept-encoding",
+        "x-content-type-options": "nosniff"
+      },
+      "bodyPreview": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><link rel=\"shortcut icon\" href=\"/favicon.ico\"/><meta name=\"referrer\" content=\"strict-origin-when-cross-origin\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"theme-color\" content=\"#000000\"/><link rel=\"stylesheet\" href=\"https://www.paypalobjects.com/paypal-ui/web/fonts-and-normalize/2-0-0/fonts-and-normalize.min.css\"/><link rel=\"preload\" as=\"font\" type=\"font/woff2\" crossorigin href=\"https://www.paypalobjects.com/paypal-ui/fonts/PayPalOpen-Regular.woff2\"/><link rel=\"preload\" as=\"font\" type=\"font/woff2\" crossorigin href=\"https://www.paypalobjects.com/paypal-ui/fonts/PayPalOpen-Bold.woff2\"/><script>if(window.opener)try{window.opener.origin&&console.log(\"safe\")}catch{console.log(\"unsafe\"),window.opener.close()}</script><script type=\"application/json\" id=\"policy-data\">{\n        \"policies\": [\"CookieBanner\"],\n        \"tenant\": \"loanbuilder\",\n        \"policyData\": { \"country\": \"US\", \"language\": \"en\" },\n        \"tenantData\": { \"cookiePrefsString\": \"cookie_prefs\" }\n      }</script><script src=\"https://www.paypalobjects.com/ncs/ncs.js\"></script><link href=\"/static/css/4.326f5c35.chunk.css\" rel=\"stylesheet\"><link href=\"/static/css/main.d3ab92a8.chunk.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id=\"root\"></div><script>!function(e){function r(r){for(var n,a,i=r[0],c=r[1],l=r[2],s=0,p=[];s<i.length;s++)a=i[s],Object.prototype.hasOwnProperty.call(o,a)&&o[a]&&p.push(o[a][0]),o[a]=0;for(n in c)Object.prototype.hasOwnProperty.call(c,n)&&(e[n]=c[n]);for(f&&f(r);p.length;)p.shift()();return u.push.apply(u,l||[]),t()}function t(){for(var e,r=0;r<u.length;r++){for(var t=u[r],n=!0,i=1;i<t.length;i++){var c=t[i];0!==o[c]&&(n=!1)}n&&(u.splice(r--,1),e=a(a.s=t[0]))}return e}var n={},o={3:0},u=[];function a(r){if(n[r])return n[r].exports;var t=n[r]={i:r,l:!1,exports:{}};return e[r].call(t.exports,t,t.exports,a),t.l=!0,t.exports}a.e=function(e){var r=[],t=o[e];if(0!==t)if(t)r.push(t[2]);else{var n=new Promise((function(r,n){t=o[e]=[r,n]}));r.push(t[2]=n);var u,i=document.createElement(\"script\");i.charset=\"utf-8\",i.timeout=120,a.nc&&i.setAttribute(\"nonce\",a.nc),i.src=function(e){return a.p+\"static/js/\"+({}[e]||e)+\".\"+{0:\"f4ecda89\",1:\"76dfb900\"}[e]+\".chunk.js\"}(e);var c=new Error;u=function(r){i.onerror=i.onload=null,clearTimeout(l);var t=o[e];if(0!==t){if(t){var n=r&&(\"load\"===r.type?\"missing\":r.type),u=r&&r.target&&r.target.src;c.message=\"Loading chunk \"+e+\" failed.\\n(\"+n+\": \"+u+\")\",c.name=\"ChunkLoadError\",c.type=n,c.request=u,t[1](c)}o[e]=void 0}};var l=setTimeout((function(){u({type:\"timeout\",target:i})}),12e4);i.onerror=i.onload=u,document.head.appendChild(i)}return Promise.all(r)},a.m=e,a.c=n,a.d=function(e,r,t){a.o(e,r)||Object.defineProperty(e,r,{enumerable:!0,get:t})},a.r=function(e){\"undefined\"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:\"Module\"}),Object.defineProperty(e,\"__esModule\",{value:!0})},a.t=function(e,r){if(1&r&&(e=a(e)),8&r)return e;if(4&r&&\"object\"==typeof e&&e&&e.__esModule)return e;var t=Object.create(null);if(a.r(t),Object.defineProperty(t,\"default\",{enumerable:!0,value:e}),2&r&&\"string\"!=typeof e)for(var n in e)a.d(t,n,function(r){return e[r]}.bind(null,n));return t},a.n=function(e){var r=e&&e.__esModule?function(){return e.default}:function(){return e};return a.d(r,\"a\",r),r},a.o=function(e,r){return Object.prototype.hasOwnProperty.call(e,r)},a.p=\"/\",a.oe=function(e){throw console.error(e),e};var i=this[\"webpackJsonpcpr-web-loans\"]=this[\"webpackJsonpcpr-web-loans\"]||[],c=i.push.bind(i);i.push=r,i=i.slice();for(var l=0;l<i.length;l++)r(i[l]);var f=c;t()}([])</script><script src=\"/static/js/4.ca0b93d3.chunk.js\"></script><script src=\"/static/js/main.def48761.chunk.js\"></script><script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML=\"window.__CF$cv$params={r:'9c8830bcb9fb945e',t:'MTc3MDE4NzM3MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);\";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body><script id=\"ocrolus-initializer-script\">!async function(s,t,i,e,a,c,o){try{var n=await fetch(a+\"/sri-hash\"),r=(await n.json()).sri_hash||\"\";r&&(s[e]=s[e]||function(){(s[e].q=s[e].q||[]).push(arguments)},js=t.createElemen",
+      "waf": "Cloudflare"
+    },
+    "dns": [
+      "104.19.156.49",
+      "104.19.157.49",
+      "2606:4700::6813:9c31",
+      "2606:4700::6813:9d31"
+    ],
+    "dnsDesync": {
+      "vulnerable": false,
+      "details": {
+        "aRecords": [
+          "104.19.156.49",
+          "104.19.157.49"
+        ],
+        "aaaaRecords": [
+          "2606:4700::6813:9c31",
+          "2606:4700::6813:9d31"
+        ],
+        "cname": [
+          "my.loanbuilder.com.cdn.cloudflare.net"
+        ]
+      },
+      "note": "Basic DNS record consistency check. LLM analysis recommended for advanced desync detection."
+    }
+  },
+  "analysis": {
+    "raw_analysis": "LLM Analysis Failed"
+  },
+  "zeroDayAnalysis": {
+    "analysis": null,
+    "vulnerabilities": []
+  }
+}

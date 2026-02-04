@@ -1,0 +1,63 @@
+{
+  "scanData": {
+    "target": "paypal.me",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "accept-ch": "Sec-CH-UA-Full",
+        "accept-ranges": "bytes",
+        "age": "5146",
+        "cache-control": "public, max-age=3600",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-length": "15352",
+        "content-security-policy": "default-src 'self' https://*.paypal.com https://*.paypalobjects.com 'unsafe-inline'; style-src 'self' https://*.paypal.com https://*.paypalobjects.com https://*.paypalinc.com 'unsafe-inline'; script-src 'nonce-/ZQy9SqSWqkOn5fByhD5u3vYt8gsnQ0ULXkYEhkY5XE5MfuI' 'self' 'unsafe-inline' https://*.paypal.com https://*.paypalobjects.com https://*.paypalinc.com; img-src 'self' https: data:; font-src 'self' https://*.paypal.com https://*.paypalobjects.com data:; object-src 'none'; frame-src 'self' https://*.paypalobjects.com https://*.paypal.com https://*.qualtrics.com; connect-src 'self' 'unsafe-inline' https://*.paypal.com https://nexus.ensighten.com https://*.go-mpulse.net https://*.akstat.io https://*.qualtrics.com; form-action 'self' https://*.paypal.com; base-uri 'self' https://*.paypal.com; upgrade-insecure-requests;; report-uri https://www.paypal.com/csplog/api/log/csp",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Wed, 04 Feb 2026 06:42:48 GMT",
+        "dc": "ccg11-origin-www-1.paypal.com",
+        "etag": "W/\"14a37-6smxqojAMFgh401OYlF89hhuBq8\"",
+        "origin-trial": "AmF3SS0NWoXo3HaojgmIVVXavukRnZH597u+xZNXRCiKWzSKzfNPHw9NC32GmblY12+HXpkCEYeYGyvRBNkkJg0AAABbeyJvcmlnaW4iOiJodHRwczovL3BheXBhbC5jb206NDQzIiwiZmVhdHVyZSI6IlRwY2QiLCJleHBpcnkiOjE3MzUzNDM5OTksImlzU3ViZG9tYWluIjp0cnVlfQ==",
+        "paypal-debug-id": "f3572049a1255",
+        "server-timing": "content-encoding;desc=\"gzip\",x-cdn;desc=\"fastly\"",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish, 1.1 varnish",
+        "x-cache": "HIT, MISS, MISS",
+        "x-cache-hits": "0, 0, 0",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-served-by": "cache-bur-kbur8200099-BUR, cache-bur-kbur8200099-BUR",
+        "x-timer": "S1770187369.602219,VS0,VE45",
+        "x-xss-protection": "1; mode=block"
+      },
+      "bodyPreview": "\n    <!DOCTYPE html>\n    <html lang=\"en_US\" dir=\"ltr\"><head><style nonce=\"/ZQy9SqSWqkOn5fByhD5u3vYt8gsnQ0ULXkYEhkY5XE5MfuI\">@font-face{font-family:Plain;font-weight:400;font-display:swap;font-style:normal;src:url(\"https://www.paypalobjects.com/marketing/pp-com-components/fonts/PayPal%20Plain/PayPalPlain-Regular.woff2\") format(\"woff2\");}@font-face{font-family:Plain;font-weight:500;font-display:swap;font-style:normal;src:url(\"https://www.paypalobjects.com/marketing/pp-com-components/fonts/PayPal%20Plain/PayPalPlain-Medium.woff2\") format(\"woff2\");}@font-face{font-family:PayPal Pro;font-weight:400;font-display:swap;font-style:normal;src:url(\"https://www.paypalobjects.com/marketing/pp-com-components/fonts/PayPal%20Pro/PayPalProSWeb-Book.woff2\") format(\"woff2\");}@font-face{font-family:PayPal Pro;font-weight:900;font-display:swap;font-style:normal;src:url(\"https://www.paypalobjects.com/marketing/pp-com-components/fonts/PayPal%20Pro/PayPalProSWeb-Black.woff2\") format(\"woff2\");}body,html{font-family:Plain,Helvetica Neue,Arial,sans-serif;}</style>\n<link rel=\"preload\" as=\"font\" crossOrigin href=\"https://www.paypalobjects.com/marketing/pp-com-components/fonts/PayPal%20Plain/PayPalPlain-Regular.woff2\" type=\"font/woff2\">\n<link rel=\"preload\" as=\"font\" crossOrigin href=\"https://www.paypalobjects.com/marketing/pp-com-components/fonts/PayPal%20Plain/PayPalPlain-Medium.woff2\" type=\"font/woff2\">\n<link rel=\"preload\" as=\"font\" crossOrigin href=\"https://www.paypalobjects.com/marketing/pp-com-components/fonts/PayPal%20Pro/PayPalProSWeb-Book.woff2\" type=\"font/woff2\">\n<link rel=\"preload\" as=\"font\" crossOrigin href=\"https://www.paypalobjects.com/marketing/pp-com-components/fonts/PayPal%20Pro/PayPalProSWeb-Black.woff2\" type=\"font/woff2\">\n<link rel=\"apple-touch-icon\" sizes=\"64x64\" href=\"https://www.paypalobjects.com/marketing/web/icons/monogram/pp64.png\">\n<link rel=\"apple-touch-icon\" sizes=\"72x72\" href=\"https://www.paypalobjects.com/marketing/web/icons/monogram/pp72.png\">\n<link rel=\"apple-touch-icon\" sizes=\"114x114\" href=\"https://www.paypalobjects.com/marketing/web/icons/monogram/pp114.png\">\n<link rel=\"apple-touch-icon\" sizes=\"144x144\" href=\"https://www.paypalobjects.com/marketing/web/icons/monogram/pp144.png\">\n<link rel=\"apple-touch-icon\" sizes=\"258x258\" href=\"https://www.paypalobjects.com/marketing/web/icons/monogram/pp258.png\">\n<link rel=\"icon\" sizes=\"32x32\" href=\"https://www.paypalobjects.com/marketing/web/icons/monogram/pp32.png\">\n<link rel=\"shortcut icon\" sizes=\"32x32\" href=\"https://www.paypalobjects.com/marketing/web/icons/monogram/pp32.png\">\n<link rel=\"shortcut icon\" sizes=\"196x196\" href=\"https://www.paypalobjects.com/marketing/web/icons/monogram/pp196.png\">\n<link href=\"https://www.paypalobjects.com/globalnav/css/main-b25ARLg3.css\" rel=\"stylesheet\">\n<style nonce=\"/ZQy9SqSWqkOn5fByhD5u3vYt8gsnQ0ULXkYEhkY5XE5MfuI\">button,hr,input{overflow:visible}progress,sub,sup{vertical-align:baseline}[type=\"checkbox\"],[type=\"radio\"],legend{box-sizing:border-box;padding:0}html{box-sizing:border-box;font-synthesis:style small-caps;-webkit-text-size-adjust:100%;line-height:1.15}*,:after,:before{box-sizing:inherit}body,html{height:100%}body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;margin:0}details,main{display:block}h1{font-size:2em;margin:.67em 0}hr{box-sizing:content-box;height:0}code,kbd,pre,samp{font-family:monospace;font-size:1em}a{background-color:transparent}abbr[title]{border-bottom:none;text-decoration:underline;-webkit-text-decoration:underline dotted;text-decoration:underline dotted}b,strong{font-weight:bolder}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative}sub{bottom:-0.25em}sup{top:-0.5em}img{border-style:none}button,input,optgroup,select,textarea{font-family:inherit;font-size:100%;line-height:1.15;margin:0}button,select{text-transform:none}[type=\"button\"],[type=\"reset\"],[type=\"submit\"],button{-webkit-appearance:button}[type=\"button\"]::-moz-focus-inner,[type=\"reset\"]::-moz-focus-inner,[type=\"submit\"]::-moz-focus-inner,button::-moz-focus-inner{border-style:none;padding:0}[type=\"button\"]:-moz-focusring,[type=\"reset\"]:-moz-focusring,[type=\"submit\"]:-moz-focusring,button:-moz-focusring{outline:ButtonText dotted 1px}fieldset{padding:.35em .75em .625em}legend{color:inherit;display:table;max-width:100%;white-space:normal}textarea{overflow:auto}[type=\"number\"]::-webkit-inner-spin-button,[type=\"number\"]::-webkit-outer-spin-button{height:auto}[type=\"search\"]{-webkit-appearance:textfield;outline-offset:-2px}[type=\"search\"]::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}[hidden],template{display:none}</style>\n<script nonce=\"/ZQy9SqSWqkOn5fByhD5u3vYt8gsnQ0ULXkYEhkY5XE5MfuI\">window.__GLOBAL_NAV_CONTEXT_HEADER__ = {\"config\":{\"useMinimalHeader\":false,\"rtl\":false,\"smbRebrand\":true,\"compactHeader\":true,\"theme\":\"white\",\"foundationTheme\":\"ppe\",\"fptiTracking\":{\"xe\":\"112102,112068\",\"xt\":\"162357,162136\"},\"dw",
+      "waf": "None detected"
+    },
+    "dns": [
+      "162.159.141.96",
+      "151.101.65.21",
+      "151.101.129.21"
+    ],
+    "dnsDesync": {
+      "vulnerable": false,
+      "details": {
+        "aRecords": [
+          "151.101.129.21",
+          "151.101.65.21",
+          "162.159.141.96"
+        ],
+        "aaaaRecords": [],
+        "cname": []
+      },
+      "note": "Basic DNS record consistency check. LLM analysis recommended for advanced desync detection."
+    }
+  },
+  "analysis": {
+    "raw_analysis": "LLM Analysis Failed"
+  },
+  "zeroDayAnalysis": {
+    "analysis": null,
+    "vulnerabilities": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "scanData": {
+    "target": "*.venmo.com",
+    "http": {
+      "error": "TypeError: fetch failed"
+    },
+    "dns": {
+      "error": "Error: getaddrinfo ENOTFOUND *.venmo.com"
+    },
+    "dnsDesync": {
+      "vulnerable": false,
+      "details": {
+        "aRecords": [
+          "100.51.82.226",
+          "44.207.36.190",
+          "34.202.183.13",
+          "107.20.213.120",
+          "54.81.5.190",
+          "52.72.177.7",
+          "98.83.200.196",
+          "54.91.67.238"
+        ],
+        "aaaaRecords": [],
+        "cname": []
+      },
+      "note": "Basic DNS record consistency check. LLM analysis recommended for advanced desync detection."
+    }
+  },
+  "analysis": {
+    "raw_analysis": "LLM Analysis Failed"
+  },
+  "zeroDayAnalysis": {
+    "analysis": null,
+    "vulnerabilities": []
+  }
+}
